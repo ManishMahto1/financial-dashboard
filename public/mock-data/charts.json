@@ -1,0 +1,21 @@
+{
+  "clients": {
+    "categories": ["Online", "New", "Active", "InActive"],
+    "values": [60, 541, 3824, 2],
+    "colors": ["#F59E0B", "#10B981", "#EF4444", "#991B1B"]
+  },
+  "sipBusiness": [
+    { "month": "Mar", "value": 0.8, "target": 90 },
+    { "month": "Apr", "value": 1.2, "target": 95 },
+    { "month": "May", "value": 1.8, "target": 105 },
+    { "month": "Jun", "value": 2.4, "target": 120 }
+  ],
+  "monthlyMIS": [
+    { "month": "Jan", "purchases": 0.4, "redemptions": -0.2, "net": 0.2 },
+    { "month": "Feb", "purchases": 0.3, "redemptions": -0.1, "net": 0.2 },
+    { "month": "Mar", "purchases": 0.5, "redemptions": -0.3, "net": 0.2 },
+    { "month": "Apr", "purchases": 0.6, "redemptions": -0.2, "net": 0.4 },
+    { "month": "May", "purchases": 0.7, "redemptions": -0.1, "net": 0.6 },
+    { "month": "Jun", "purchases": 0.8, "redemptions": -0.2, "net": 0.6 }
+  ]
+}
