@@ -15,7 +15,25 @@ bun dev
 ```
 
 
-## Learn More
 
+```
+📦 Installation
+Clone the repository
+```
+bash
+git clone <https://github.com/ManishMahto1/financial-dashboard>
+cd financial-dashboard
+Install dependencies
+```
+bash
+npm install
+Run the development server
+```
+```
+bash
+npm run dev
+Open your browser
+Navigate to http://localhost:3000
 
-## Deploy on Vercel
+```
+
